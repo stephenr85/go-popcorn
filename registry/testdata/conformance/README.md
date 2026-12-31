@@ -8,4 +8,5 @@
 It is data shared by every runtime of the key grammar, so it is copied, never edited here. When php-popcorn changes
 it, copy it again and name the new commit above.
 
-`key_test.go` drives `grammar`, `equality` and `hierarchy`. `routing` belongs to the registry index.
+`key_test.go` drives `grammar`, `equality` and `hierarchy`; `capabilities_test.go` drives `routing` through
+`RegistryIndex.RouteTo`.
