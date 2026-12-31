@@ -8,4 +8,10 @@ It is written the Go way (generics, `context.Context`, errors, construction owne
 ported line for line. Its scope is recorded in whiffletree-ecosystem's
 `.scratch/stephenr85/whiffletree/schema-ladders/recommendations.md`, recommendation P.
 
-Nothing is implemented yet.
+## Packages
+
+- `registry`: keys (`ParseKey`, `TryParseKey`), the typed `Registry[T]` interface, `BasicRegistry[T]` to embed, and
+  `OnKeyDuplicate` (`Supersede`, `Reject`, `Admit`), with sentinel errors checked by `errors.Is`. The key grammar is
+  proven against php-popcorn's conformance corpus, copied into `registry/testdata/conformance/`.
+
+The registry index, the ladder and invocables are still to come.
