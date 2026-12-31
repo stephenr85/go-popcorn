@@ -17,5 +17,5 @@ ported line for line. Its scope is recorded in whiffletree-ecosystem's
   built by the program, with longest-prefix `RouteTo`), the `Authorizer` gate (`Gated`, with the actor carried by
   `WithActor`), and the capability interfaces `Forgettable`, `Nested`, `Filled` and `Laddered`.
 - `ladder`: `Ladder` climbs ordered rungs and accepts the first result whose confidence reaches the threshold.
-
-Invocables are still to come.
+- `invocable`: `Invocable` (a named capability, map in and map out), `LocalInvocable` wrapping a Go function, and
+  `Binding`, the seam where a host supplies another transport. Invocables register in a `Registry[Invocable]`.
